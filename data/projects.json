@@ -1447,6 +1447,104 @@
    "subtitle": "He's Craig Theme Song"
   },
   {
+   "slug": "rad-amplify",
+   "title": "RAD Amplify",
+   "summary": "The first direction was couture: the authority of a fashion house. I pivoted to the record label. A great label hears something before the market does, gives it a stage, and never becomes the artist. That is RAD Amplify’s work with creators.\n\nThe category dresses like software. I sampled twenty competitors: eighteen sit on white, twelve build on blue or violet. RAD Amplify sells judgment about culture, so the identity starts in the dark and takes its cues from music, publishing and the stage.\n\nThe idea is First Light, the hour before anyone else is up, when something has started to form and the market hasn’t seen it yet. A signal appears in the gap. Light breaks through the name. The word lifts. The point opens into a field.",
+   "categories": [
+    "brand"
+   ],
+   "details": [
+    {
+     "label": "Client",
+     "text": "RAD Amplify (a RAD Intel company)"
+    },
+    {
+     "label": "Type",
+     "text": "Brand Identity Refresh"
+    },
+    {
+     "label": "Output",
+     "text": "Lockup, mark, color, typography, fan graphic, 66-page brand book, web tokens, AI brand reference"
+    },
+    {
+     "label": "Role",
+     "text": "Creative Direction & Identity Design"
+    },
+    {
+     "label": "Typography",
+     "text": "Söhne Schmal, Tiempos Text, Founders Grotesk"
+    }
+   ],
+   "cover": "assets/img/rad-amplify-mark.jpg",
+   "items": [
+    {
+     "title": "The Gap",
+     "caption": "The mark came first. Two strokes rise toward each other and stop just short of meeting, and the eye puts a spark where nothing is drawn. It reads as a symbol first and a letter second. The signal is there before anyone agrees on what they are seeing.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-mark.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "The Cut",
+     "caption": "The mark’s left stroke, turned ninety degrees and driven through the name. It opens amplify at the p, and the spotlight comes through.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-cut.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "The Lockup",
+     "caption": "RAD above a lowercase amplify, cut through. Every measurement is a percentage of amplify’s ascender, so the lockup rebuilds exactly at any size. The letters never leave the baseline, and the diagonal still makes “ify” appear to rise. The word amplifies itself.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-lockup.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "Color",
+     "caption": "Six colors, weighted by how much of a composition each one carries. Obsidian is the field, because light needs somewhere to appear. Cue, the red, gets three percent and appears once. Champagne is reserved for light: the glow and the beam, never a flat fill.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-color.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "Type",
+     "caption": "Three typefaces, one job each. Söhne Schmal takes positions in compressed caps. Tiempos Text does the explaining. Founders Grotesk labels and measures, and the wordmark was cut from it.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-type.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "Voice",
+     "caption": "The brand speaks in two registers. The Outlaw names the enemy in eight words or fewer. The Sage follows with the proof, in sentence case. The enemy is a habit, never a competitor.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-voice.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "In Use: The Deck",
+     "caption": "A pitch slide built by the rules. One headline, one number, one red. The comparison sits beside the claim, and the source sits under the chart.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-deck.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "In Use: The Stage",
+     "caption": "The system at 44 feet. On a keynote wall the fan opens from the cut, the center stays dark for the speaker, and the headline holds an outer third. RAD Amplify runs the light. Someone else stands in it.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-stage.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "subtitle": "Brand Identity Refresh"
+  },
+  {
    "slug": "softshox",
    "title": "SoftShox",
    "summary": "SoftShox builds soft helmet technology — Stanford bioengineering designed to absorb the impacts hard shells can’t. Founded by former athletes who turned their own concussions into the mission, they needed what every product company wants: their swoosh.\n\nThe answer was already in their old wordmark. Duplicate the S, flip it, and the overlap draws a single S in the negative space — SoftShox spelled in one gesture instead of ten letters. The two abstract forms do double duty: they’re also a pair of shock absorbers, which is the whole point of what the company engineers.",
