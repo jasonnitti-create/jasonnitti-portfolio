@@ -1,14 +1,19 @@
 {
  "name": "Jason Nitti",
- "tagline": "Creative Director / Polymath",
+ "tagline": "Executive Creative Director / Author / Musician",
  "linkedin": "https://www.linkedin.com/in/jason-nitti-b01b1b7/",
  "masthead": {
   "src": "assets/masthead.mp4"
  },
  "about": [
-  "Jason Nitti’s career began in early 2000 as a music producer in the Atlanta scene. His avant garde approach to music and marketing attracted attention from such industry greats as Dr. Dre, Jimmy Iovine and Timbaland. But Jason found he could offer more than just beats to local music acts. He saw the opportunity for branding in a crowded local hip hop scene. Jason’s aptitude for marketing and design would later land him in the New York City advertising world. He naturally gravitated towards brands looking to leverage non-traditional approaches to advertising. This meant staying on top of the latest technological and digital innovations in a landscape vying for cultural relevancy.",
-  "Jason is an award-winning creative where he’s managed and led multi-disciplined creative departments at agencies like Anomaly, 72&Sunny, KidinaKorner and Huge. He recently developed the story practice at Atlanta’s Goods & Services where he helped evolve it into a full service creative shop.",
-  "From creating a first ever Oculus VR collaboration between industry giants, Marvel and Samsung to collaborating with IBM’s Watson and Alex Da Kid to help make a hit song, Jason is always welcome to new challenges and landscapes. He’s led fully integrated projects spanning traditional media, experience design, TV, social and experiential for many of the world’s forward-thinking brands."
+  "Jason Nitti is an Executive Creative Director based in Atlanta with 20 years in advertising. He’s spent the last nine leading creative departments at agencies and creative companies including Huge, KIDinaKORNER, Goods & Services and Sparkloft Media.",
+  "He came into advertising through the Atlanta music scene, producing records and designing the identities of the artists he worked with. That eventually took him to New York and Los Angeles, where he worked at Young & Rubicam, Anomaly, 72andSunny and TBWA\\Chiat\\Day.",
+  "At Anomaly, he helped launch Converse Rubber Tracks, a Brooklyn recording studio where emerging artists could record for free. At 72andSunny, he worked with Samsung, Marvel and Oculus on an early experiment in virtual reality. Later, working alongside music producer Alex Da Kid, he helped IBM introduce Watson to the music industry. The work earned recognition at Cannes and The One Show.",
+  "Back in Atlanta, Jason led the creative department at Huge before joining Goods & Services, where he built the creative department as the design firm expanded into advertising and production.",
+  "Jason believes a creative director earns the trust of a team in the rooms the team isn’t in. Much of his job is making sure a good idea survives the trip from the first creative review to the finished work.",
+  "Today, he leads creative at Sparkloft Media. He joined the agency to help grow its business beyond tourism, has led several winning pitches and oversaw the agency’s rebrand. He also leads the development of its generative AI capabilities, from evaluating technology and designing production workflows to advising clients on where it makes sense to use them.",
+  "Outside the agency, Jason composes music for film and advertising, including three Super Bowl campaigns for Dunkin’ through Artists Equity. He wrote and designed We Are Living in a Stimulation, a book about the compulsion to make things, and writes Ghostwriter in the Machine, a series about AI and creativity.",
+  "He lives in Milton, Georgia, with his wife and two daughters."
  ],
  "categories": [
   {
@@ -37,145 +42,6 @@
   }
  ],
  "projects": [
-  {
-   "slug": "we-are-living-in-a-stimulation",
-   "title": "We Are Living in a Stimulation",
-   "summary": "I’ve spent most of my career inside creative systems — agencies, music, technology — and I kept noticing the same thing.\n\nFor some people, creativity isn’t inspiration. It’s compulsion.\n\nThis book isn’t about productivity or finding your muse. It’s an attempt to name the pattern behind creative compulsion, the cycle many of us live inside without realizing it.\n\nI wrote it mostly to understand myself. If it helps someone else feel a little less alone in the process, that’s enough.",
-   "categories": [
-    "nobrief",
-    "brand"
-   ],
-   "details": [
-    {
-     "label": "Project type",
-     "text": "Published Book — Kool Head Press, Atlanta"
-    },
-    {
-     "label": "Role",
-     "text": "Author, Cover & Interior Design"
-    },
-    {
-     "label": "Typography",
-     "text": "OCR-B (system voice) + Freight Text Pro (testimony)"
-    },
-    {
-     "label": "Framework",
-     "text": "The Echo Cycle: ⌁ Breach ⇌ Glitch ↻ Drift ⇒ Unleash"
-    }
-   ],
-   "cover": "assets/img/walias-book-hero.jpg",
-   "items": [
-    {
-     "title": "The Book",
-     "caption": "One part memoir, one part reframe. Not a book about finding your muse — a field guide for the people who don’t get inspired so much as infected: the bridge that cracks your ribs, the stranger’s laugh that becomes a protagonist, the lights still on at 2:17 AM. It names the pattern so the compulsion stops looking like chaos.",
-     "type": "image",
-     "src": "assets/img/walias-book-hero.jpg",
-     "w": 3166,
-     "h": 2336
-    },
-    {
-     "title": "The Type System",
-     "caption": "Two voices, two typefaces. OCR-B — drawn in 1968 for machines to read — speaks as the Stimulation: chapter marks, diagnostics, the system addressing you. Freight Text Pro carries the human testimony underneath it. No ornament, no pull-quote theatrics; the argument is the tension between the two, set in type and left alone.",
-     "type": "image",
-     "src": "assets/img/walias-design-montage.jpg",
-     "w": 1920,
-     "h": 936
-    },
-    {
-     "title": "The Echo Cycle",
-     "caption": "The book’s core model, drawn as signal: ⌁ Breach, ⇌ Glitch, ↻ Drift, ⇒ Unleash. Each phase owns a glyph, and the glyphs recur through the interior as wayfinding — a notation system the reader learns the same way the author did: by repetition.",
-     "type": "image",
-     "src": "assets/img/walias-echo-cycle.jpg",
-     "w": 1400,
-     "h": 2064
-    },
-    {
-     "title": "Transmission",
-     "caption": "The book trailer — an excerpt from the chapter of the same name. Cut to transmit the book’s worldview rather than summarize it. Sound on.",
-     "type": "video",
-     "src": "assets/vid/walias-trailer.mp4",
-     "poster": "assets/vid/walias-trailer.jpg"
-    }
-   ],
-   "links": [
-    {
-     "label": "Official Book Site →",
-     "url": "https://jasonnitti.com/stimulation"
-    }
-   ],
-   "subtitle": "Author + Book Design"
-  },
-  {
-   "slug": "one-last-ride",
-   "title": "One Last Ride",
-   "subtitle": "Higgsfield Festival Short",
-   "summary": "A funeral procession goes off course, and a grandfather takes the long way to the Pacific. On the I-5 above Trestles the hearse clips a camper van's cargo, the coffin opens on the asphalt, and a seventy-eight-year-old man in a good suit lands on a stranger's surfboard. He rides eight lanes of Southern California traffic to the sea. His eyes never open.\n\nHe's seventy-eight on purpose. A man in his forties leaves a widow and small children, and the audience does that math. A long life everyone saw ending is grief people can survive, and survivable grief is the only thing that gives them permission to laugh.\n\nI wrote, directed and edited the film for the Higgsfield Global Film Festival, generated every shot in Higgsfield Cinema Studio, and prompted the score and cut it to picture. Four minutes, no dialogue.",
-   "categories": [
-    "nobrief"
-   ],
-   "details": [
-    {
-     "label": "Type",
-     "text": "Short Film, wordless, 4 min"
-    },
-    {
-     "label": "Festival",
-     "text": "Higgsfield Global Film Festival"
-    },
-    {
-     "label": "Role",
-     "text": "Writer, Director, Editor; every shot generated; score prompted and cut to picture"
-    },
-    {
-     "label": "Tools",
-     "text": "Higgsfield Cinema Studio"
-    },
-    {
-     "label": "Method",
-     "text": "Locked environment plates first, one force per shot, approved stills before animation, a dated decision log"
-    }
-   ],
-   "cover": "assets/img/one-last-ride-cover.jpg",
-   "items": [
-    {
-     "title": "One Last Ride",
-     "caption": "The full film. Sound on. The score never acknowledges a save or stings an impact; it keeps its own tempo while the freeway comes apart.",
-     "type": "video",
-     "src": "assets/vid/one-last-ride.mp4",
-     "poster": "assets/img/one-last-ride-cover.jpg"
-    },
-    {
-     "title": "The Rule",
-     "caption": "He never performs his own recovery. Every save comes from outside him: the road crown, a sedan's quarter panel, a median barrier, the curved inside of a concrete culvert on a flatbed. A corpse that surfs is absurd and dignified; a corpse that balances is a stunt reel. Any generation that showed him bracing, stepping or correcting was cut, including some of the best-looking ones.",
-     "type": "image",
-     "src": "assets/img/one-last-ride-rule.jpg"
-    },
-    {
-     "title": "Two Languages",
-     "caption": "Two camera grammars, assigned by subject and cut against each other. The freeway gets 24mm at road level or 135mm compressed, hard backlight, two-second cuts. The family car gets a locked 50mm at seated eye height, so the camera holds on a face while the catastrophe happens behind it. A third, stylized grammar made it into pre-production. Two shots out of seventy read as a mistake, so I cut it.",
-     "type": "image",
-     "src": "assets/img/one-last-ride-family.jpg"
-    },
-    {
-     "title": "The Cut",
-     "caption": "Generative models fail at the instant of transformation: a body changing orientation, two objects converging. So the film never shows that frame. The coffin-to-board transfer happens between these two shots, and the audience builds it in the gap. I spent six days trying to generate that half-second before the cut won. Five impossible moments in four minutes all live in the edit.",
-     "type": "image",
-     "src": "assets/img/one-last-ride-cut.jpg"
-    },
-    {
-     "title": "The Water",
-     "caption": "Silence comes in four times, never at the same length. The longest one is the water.",
-     "type": "image",
-     "src": "assets/img/one-last-ride-water.jpg"
-    },
-    {
-     "title": "The Girl",
-     "caption": "The dead man is the spectacle. The girl is the story. Across the ride her mother laughs, catches herself, and decides to keep up. The adults experience a death as catastrophe; the child experiences it as something else. The film ends on her face and holds there. Whatever she's feeling stays hers.",
-     "type": "image",
-     "src": "assets/img/one-last-ride-girl.jpg"
-    }
-   ]
-  },
   {
    "slug": "ibm-watson-alex-da-kid",
    "title": "IBM Watson + Alex Da Kid",
@@ -252,232 +118,145 @@
    "subtitle": "Music + AI Campaign"
   },
   {
-   "slug": "ibm-watson-phase-2",
-   "title": "Phase 2 - IBM Watson + Alex Da Kid",
-   "summary": "Keeping up with the thousands of new songs uploaded to the internet daily was impossible for music producer, Alex da Kid. So IBM helped him reinvent the process.",
+   "slug": "samsung-marvel",
+   "title": "Samsung + Marvel",
+   "summary": "Our mission: Activate a true global partnership between the biggest brand in technology and the biggest name in entertainment . Or was it, have as much fun as possible?",
    "categories": [
-    "campaign",
-    "influencer"
+    "campaign"
    ],
    "details": [
     {
+     "label": "Client",
+     "text": "Samsung + Marvel + Oculus (click thumbnails for details)"
+    },
+    {
      "label": "Type",
-     "text": "Direct, B2B, Influencer"
+     "text": "Retail, VR Experience & Global Recruitment Campaign"
     },
     {
      "label": "Output",
-     "text": "Online videos, content partnerships, social, influencer launch event, album artwork, radio idents, media tour."
+     "text": "2 short films, VR experience, retail, online, digital, app, promotion"
     },
     {
      "label": "Industry",
-     "text": "Music, Technology, A.I."
+     "text": "Consumer Electronics, Entertainment"
     },
     {
      "label": "Agency",
-     "text": "KidInAKorner, WPP"
+     "text": "72andSunny"
     }
    ],
-   "cover": "assets/img/bd6ef591-f603-4025-9abc-ad0b73e2151b.jpg",
+   "cover": "assets/img/ff06b4_dadfd054294f4fcb9a89b57d866fd00e-mv2.jpg",
    "items": [
     {
-     "title": "Case Study",
-     "caption": "In our second phase of the IBM Watson x Alex Da Kid partnership, IBM Developer, Joshua Carr, worked closely with ADK to gain insight into his vision and sensibility to drive discovery. Carr created a custom Watson solution to aid Alex’s search. A technology and entertainment industry first, Watson learned the language of music from the producer’s natural speech.",
+     "title": "Become an Avenger",
+     "caption": "As part of the launch of the new Avengers film, Samsung and Marvel collaborated to provide a wide range of themed products and consumer experiences to fans, including a mind-blowing virtual reality experience. \n\nThe immersive two minute experience that was designed for the Galaxy S6 and Gear VR Headset places fans in the middle of a battle between the Avengers and Ultron robots.",
      "type": "video",
-     "src": "assets/vid/ff06b4_515638eef80c457e95237dfb13d63c43.mp4",
-     "poster": "assets/vid/ff06b4_515638eef80c457e95237dfb13d63c43.jpg"
+     "src": "assets/vid/ff06b4_5fe74553424d4c7d9cb9a6598f0b8156.mp4",
+     "poster": "assets/vid/ff06b4_5fe74553424d4c7d9cb9a6598f0b8156.jpg"
     },
     {
-     "title": "Short Film",
-     "caption": "The creation of “Go” set a new standard for the music industry at large. To identify the perfect artist for his collaboration—rather than employ century-old A&R methods or spend countless hours casing the internet for new voices—Alex enlisted the help of IBM Watson. The technology allowed Alex to work smarter and more efficiently to uncover talent, changing the concept of A&R forever.",
+     "title": "Recruitment Film - Part 1",
+     "caption": "As part of the campaign, two cinematic films titled ‘Assemble’ were made to act as ‘recruitment’ films for the VR experience. In the films, the likes of Lionel Messi, Eddie Lacy, John John Florence, Fabian Cancellara, and two superfans all receive mysterious suitcases that match them to an Avenger and send them to a secret hideout. There, they train to become the heroes with the help of the Galaxy S6 and Gear VR headset.\n\nDirected by Mark Webb",
      "type": "video",
-     "src": "assets/vid/ff06b4_1a2d99b47e9b497e883b7c6049f0c0f4.mp4",
-     "poster": "assets/vid/ff06b4_1a2d99b47e9b497e883b7c6049f0c0f4.jpg"
+     "src": "assets/vid/ff06b4_822a3416015046018e991479d0ea4923.mp4",
+     "poster": "assets/vid/ff06b4_822a3416015046018e991479d0ea4923.jpg"
     },
     {
-     "title": "The Song - Alex Da Kid - Go ft. H.E.R., Rapsody",
-     "caption": "“Go” is said to be the first of many “game-changing moments” and singles that are birthed from using the Watson Artist Discovery Tool.",
+     "title": "Recruitment Film - Part 2",
+     "caption": "The mission eventually broadens out to the wider audience of Avengers fans and they are then invited to take part in the 360° viewing experience through the Gear VR headset via an app available in the Oculus VR store.",
      "type": "video",
-     "src": "assets/vid/ff06b4_95e31bf9733e4f68a3a4c06bb7e8eda7.mp4",
-     "poster": "assets/vid/ff06b4_95e31bf9733e4f68a3a4c06bb7e8eda7.jpg"
+     "src": "assets/vid/ff06b4_411dc154f6bb44c189866cd96f63fd5b.mp4",
+     "poster": "assets/vid/ff06b4_411dc154f6bb44c189866cd96f63fd5b.jpg"
     },
     {
-     "title": "",
-     "caption": "",
-     "type": "video",
-     "src": "assets/vid/ff06b4_469fa7bda65542c1b3bb210e6dc03822.mp4",
-     "poster": "assets/vid/ff06b4_469fa7bda65542c1b3bb210e6dc03822.jpg"
-    },
-    {
-     "title": "Go - Album Art",
-     "caption": "Concepted, designed, and produced the official album artwork for the release of the track.",
+     "title": "Making it real",
+     "caption": "Samsung also rolled out a series of activities for retail, online and digital channels, as well as a special promotion where 1000 super fans were sent the briefcases seen in the films, containing an S6 preloaded with the 360-degree experience",
      "type": "image",
-     "src": "assets/img/ff06b4_c9576787d36c4110a2da9dee173534a8-mv2.jpg",
-     "w": 640,
-     "h": 640
+     "src": "assets/img/ff06b4_f38d080007c640f0be8b6e3bcb08a1f5-mv2.jpg",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "title": "In-Theater TVCs",
+     "caption": "Promoting Samsung’s Galaxy phones in theaters alongside Marvel Studios’ release of “Avengers: Age of Ultron,” the 60-second spot transitions between detailed close-ups of Captain America’s shield, Thor’s hammer, Iron Man’s gauntlet, and Samsung phones",
+     "type": "video",
+     "src": "assets/vid/ff06b4_796080393d934bd7ad1749dc492a53ac.mp4",
+     "poster": "assets/vid/ff06b4_796080393d934bd7ad1749dc492a53ac.jpg"
     }
    ],
-   "subtitle": "Music + AI Campaign, Pt. 2"
+   "subtitle": "Marvel Short Films + VR"
   },
   {
-   "slug": "good-will-dunkin",
-   "title": "Good Will Dunkin'",
-   "summary": "For Super Bowl LX, Dunkin' reimagined its iced coffee origin story as a lost 1995 sitcom pilot: Ben Affleck stars with Jennifer Aniston, Matt LeBlanc, Jason Alexander, Ted Danson, Alfonso Ribeiro, Jaleel White and Jasmine Guy — plus a Tom Brady cameo. Theme music composed by Jason Nitti in authentic 90s sitcom style.",
+   "slug": "one-last-ride",
+   "title": "One Last Ride",
+   "subtitle": "Higgsfield Festival Short",
+   "summary": "A funeral procession goes off course, and a grandfather takes the long way to the Pacific. On the I-5 above Trestles the hearse clips a camper van's cargo, the coffin opens on the asphalt, and a seventy-eight-year-old man in a good suit lands on a stranger's surfboard. He rides eight lanes of Southern California traffic to the sea. His eyes never open.\n\nHe's seventy-eight on purpose. A man in his forties leaves a widow and small children, and the audience does that math. A long life everyone saw ending is grief people can survive, and survivable grief is the only thing that gives them permission to laugh.\n\nI wrote, directed and edited the film for the Higgsfield Global Film Festival, generated every shot in Higgsfield Cinema Studio, and prompted the score and cut it to picture. Four minutes, no dialogue.",
    "categories": [
-    "campaign",
-    "music",
-    "influencer"
+    "nobrief"
    ],
    "details": [
     {
-     "label": "Client",
-     "text": "Dunkin'"
-    },
-    {
      "label": "Type",
-     "text": "Big Game Commercial, Celebrity Ensemble"
+     "text": "Short Film, wordless, 4 min"
     },
     {
-     "label": "Output",
-     "text": "Super Bowl LX spot “The Pilot”, Original 90s sitcom theme music"
-    },
-    {
-     "label": "Industry",
-     "text": "Food & Beverage"
-    },
-    {
-     "label": "Agency",
-     "text": "Artists Equity"
-    }
-   ],
-   "cover": "assets/img/good-will-dunkin-cover.jpg",
-   "items": [
-    {
-     "title": "The Pilot",
-     "caption": "A lost 1995 sitcom set at a Cambridge Dunkin' — equations scrawled on the shop windows, donut holes arranged in mathematical sequences, and something extraordinary hiding in plain sight. Period-correct sitcom theme song by Jason Nitti.",
-     "type": "video",
-     "src": "assets/vid/good-will-dunkin-01.mp4",
-     "poster": "assets/img/good-will-dunkin-cover.jpg"
-    }
-   ],
-   "subtitle": "Super Bowl Spot Music"
-  },
-  {
-   "slug": "dunkin",
-   "title": "Dunkin'",
-   "summary": "Crafting the Dunkin sound with their new agency, Artist Equity",
-   "categories": [
-    "campaign",
-    "music",
-    "influencer"
-   ],
-   "details": [
-    {
-     "label": "Client",
-     "text": "Dunkin' (Click thumbnails for case study)"
-    },
-    {
-     "label": "Type",
-     "text": "Campaign"
-    },
-    {
-     "label": "Output",
-     "text": "Music composition and production"
-    },
-    {
-     "label": "Agency",
-     "text": "Artist Equity"
-    }
-   ],
-   "cover": "assets/img/ff06b4_f5e27066e65244aeb46a80fff655e5f0-mv2.jpg",
-   "items": [
-    {
-     "title": "DunKings",
-     "caption": "This campaign debuted during the 2024 Grammy Awards and continued with a Super Bowl ad. It featured Ben Affleck and Matt Damon as members of the fictional band \"The DunKings,\" with cameos from celebrities like Tom Brady, Jennifer Lopez, and Jack Harlow. This campaign set a humorous tone, blending pop culture with Dunkin's brand identity\n\nTrack by Jason Nitti",
-     "type": "video",
-     "src": "assets/vid/ff06b4_898329a98e1c413abe67c3960dd96dd9.mp4",
-     "poster": "assets/vid/ff06b4_898329a98e1c413abe67c3960dd96dd9.jpg"
-    },
-    {
-     "title": "\"Ben got them beats\"",
-     "caption": "In the DunKings campaign, Ben Affleck humorously takes on the role of an aspiring pop star, playing himself with big dreams of breaking into the music industry. His backstory in the campaign is that he’s determined to make it as a singer. I had the pleasure of making Ben a library of beats to help kick off his career.",
-     "type": "video",
-     "src": "assets/vid/ff06b4_fef7ead0b1c449c1a43d338615ee65e5.mp4",
-     "poster": "assets/vid/ff06b4_fef7ead0b1c449c1a43d338615ee65e5.jpg"
-    },
-    {
-     "title": "Dunkin'Terns - Summer",
-     "caption": "The Dunkin’ Iced EP, featuring Joey Fatone and A.J. McLean as the Iced Boys, was launched as part of Dunkin’s summer Dunkin’Terns campaign. This five-track EP, available on Spotify, is inspired by Dunkin's iced beverage lineup, with each song celebrating different iced drinks like the Dunkin' Iced Coffee, Refreshers, and SPARKD’ Energy. \n\nMusic by Jason Nitti",
-     "type": "video",
-     "src": "assets/vid/ff06b4_9f7821375dff49ecab67ef5aa7e289d9.mp4",
-     "poster": "assets/vid/ff06b4_9f7821375dff49ecab67ef5aa7e289d9.jpg"
-    },
-    {
-     "title": "Dunkalatte - Fall",
-     "caption": "In the fall of 2024, Dunkin’ introduced the Dunkalatte, a new beverage inspired by Rhode Island’s coffee milk. The campaign stars Kristen Wiig, who brings her comedic flair to a series of ads that highlight the unique flavor of this limited-time drink. Check out the delicious sax.",
-     "type": "video",
-     "src": "assets/vid/ff06b4_ed69f5b5754f4725850f902ae08f0764.mp4",
-     "poster": "assets/vid/ff06b4_ed69f5b5754f4725850f902ae08f0764.jpg"
-    },
-    {
-     "title": "Dunkalatte - Product",
-     "caption": "Music by Jason Nitti",
-     "type": "video",
-     "src": "assets/vid/ff06b4_d1c25872f6284b019b611a7d1e832e3a.mp4",
-     "poster": "assets/vid/ff06b4_d1c25872f6284b019b611a7d1e832e3a.jpg"
-    }
-   ],
-   "subtitle": "Crafting the Dunkin' Sound"
-  },
-  {
-   "slug": "dunkings-2",
-   "title": "Dunkin' — DunKings 2",
-   "summary": "The sequel to DunKings: Ben Affleck's coffee-obsessed boy band returns for Super Bowl LIX, now recruiting his brother Casey Affleck and Jeremy Strong into the group, with cameo appearances from Bill Belichick, Druski, Kevin Smith, and Jason Mewes. The 60-second Big Game spot is a highlight reel pulled from a full seven-minute short film, “DunKings 2: The Movie,” which follows the band's quest to compete at Java Jam, a coffee-themed battle of the bands.\n\nI scored the film from start to finish, with additional cues and excerpts from Mophonics, the project's other music house.",
-   "categories": [
-    "campaign",
-    "music",
-    "influencer"
-   ],
-   "details": [
-    {
-     "label": "Client",
-     "text": "Dunkin'"
-    },
-    {
-     "label": "Type",
-     "text": "Big Game Commercial, Short Film"
-    },
-    {
-     "label": "Output",
-     "text": "Super Bowl LIX :60 spot + 7-minute short film “DunKings 2: The Movie”"
-    },
-    {
-     "label": "Talent",
-     "text": "Ben Affleck, Casey Affleck, Jeremy Strong, Bill Belichick, Druski, Kevin Smith, Jason Mewes"
-    },
-    {
-     "label": "Industry",
-     "text": "Food & Beverage"
-    },
-    {
-     "label": "Agency",
-     "text": "Artists Equity"
+     "label": "Festival",
+     "text": "Higgsfield Global Film Festival"
     },
     {
      "label": "Role",
-     "text": "Music Composition & Production"
+     "text": "Writer, Director, Editor; every shot generated; score prompted and cut to picture"
+    },
+    {
+     "label": "Tools",
+     "text": "Higgsfield Cinema Studio"
+    },
+    {
+     "label": "Method",
+     "text": "Locked environment plates first, one force per shot, approved stills before animation, a dated decision log"
     }
    ],
-   "cover": "assets/vid/dunkings-2.jpg",
+   "cover": "assets/img/one-last-ride-cover.jpg",
    "items": [
     {
-     "title": "DunKings 2",
-     "caption": "The boy band reunites, the lineup expands, and the battle of the bands escalates — Java Jam, Super Bowl LIX, and the full DunKings mythology, scored start to finish, with additional cues and excerpts from Mophonics.",
+     "title": "One Last Ride",
+     "caption": "The full film. Sound on. The score never acknowledges a save or stings an impact; it keeps its own tempo while the freeway comes apart.",
      "type": "video",
-     "src": "assets/vid/dunkings-2.mp4",
-     "poster": "assets/vid/dunkings-2.jpg"
+     "src": "assets/vid/one-last-ride.mp4",
+     "poster": "assets/img/one-last-ride-cover.jpg"
+    },
+    {
+     "title": "The Rule",
+     "caption": "He never performs his own recovery. Every save comes from outside him: the road crown, a sedan's quarter panel, a median barrier, the curved inside of a concrete culvert on a flatbed. A corpse that surfs is absurd and dignified; a corpse that balances is a stunt reel. Any generation that showed him bracing, stepping or correcting was cut, including some of the best-looking ones.",
+     "type": "image",
+     "src": "assets/img/one-last-ride-rule.jpg"
+    },
+    {
+     "title": "Two Languages",
+     "caption": "Two camera grammars, assigned by subject and cut against each other. The freeway gets 24mm at road level or 135mm compressed, hard backlight, two-second cuts. The family car gets a locked 50mm at seated eye height, so the camera holds on a face while the catastrophe happens behind it. A third, stylized grammar made it into pre-production. Two shots out of seventy read as a mistake, so I cut it.",
+     "type": "image",
+     "src": "assets/img/one-last-ride-family.jpg"
+    },
+    {
+     "title": "The Cut",
+     "caption": "Generative models fail at the instant of transformation: a body changing orientation, two objects converging. So the film never shows that frame. The coffin-to-board transfer happens between these two shots, and the audience builds it in the gap. I spent six days trying to generate that half-second before the cut won. Five impossible moments in four minutes all live in the edit.",
+     "type": "image",
+     "src": "assets/img/one-last-ride-cut.jpg"
+    },
+    {
+     "title": "The Water",
+     "caption": "Silence comes in four times, never at the same length. The longest one is the water.",
+     "type": "image",
+     "src": "assets/img/one-last-ride-water.jpg"
+    },
+    {
+     "title": "The Girl",
+     "caption": "The dead man is the spectacle. The girl is the story. Across the ride her mother laughs, catches herself, and decides to keep up. The adults experience a death as catastrophe; the child experiences it as something else. The film ends on her face and holds there. Whatever she's feeling stays hers.",
+     "type": "image",
+     "src": "assets/img/one-last-ride-girl.jpg"
     }
-   ],
-   "subtitle": "Super Bowl Spot Music"
+   ]
   },
   {
    "slug": "iex-stock-exchange",
@@ -560,76 +339,6 @@
    "subtitle": "Beer Brand + Super Bowl Spot"
   },
   {
-   "slug": "samsung-marvel",
-   "title": "Samsung + Marvel",
-   "summary": "Our mission: Activate a true global partnership between the biggest brand in technology and the biggest name in entertainment . Or was it, have as much fun as possible?",
-   "categories": [
-    "campaign"
-   ],
-   "details": [
-    {
-     "label": "Client",
-     "text": "Samsung + Marvel + Oculus (click thumbnails for details)"
-    },
-    {
-     "label": "Type",
-     "text": "Retail, VR Experience & Global Recruitment Campaign"
-    },
-    {
-     "label": "Output",
-     "text": "2 short films, VR experience, retail, online, digital, app, promotion"
-    },
-    {
-     "label": "Industry",
-     "text": "Consumer Electronics, Entertainment"
-    },
-    {
-     "label": "Agency",
-     "text": "72andSunny"
-    }
-   ],
-   "cover": "assets/img/ff06b4_dadfd054294f4fcb9a89b57d866fd00e-mv2.jpg",
-   "items": [
-    {
-     "title": "Become an Avenger",
-     "caption": "As part of the launch of the new Avengers film, Samsung and Marvel collaborated to provide a wide range of themed products and consumer experiences to fans, including a mind-blowing virtual reality experience. \n\nThe immersive two minute experience that was designed for the Galaxy S6 and Gear VR Headset places fans in the middle of a battle between the Avengers and Ultron robots.",
-     "type": "video",
-     "src": "assets/vid/ff06b4_5fe74553424d4c7d9cb9a6598f0b8156.mp4",
-     "poster": "assets/vid/ff06b4_5fe74553424d4c7d9cb9a6598f0b8156.jpg"
-    },
-    {
-     "title": "Recruitment Film - Part 1",
-     "caption": "As part of the campaign, two cinematic films titled ‘Assemble’ were made to act as ‘recruitment’ films for the VR experience. In the films, the likes of Lionel Messi, Eddie Lacy, John John Florence, Fabian Cancellara, and two superfans all receive mysterious suitcases that match them to an Avenger and send them to a secret hideout. There, they train to become the heroes with the help of the Galaxy S6 and Gear VR headset.\n\nDirected by Mark Webb",
-     "type": "video",
-     "src": "assets/vid/ff06b4_822a3416015046018e991479d0ea4923.mp4",
-     "poster": "assets/vid/ff06b4_822a3416015046018e991479d0ea4923.jpg"
-    },
-    {
-     "title": "Recruitment Film - Part 2",
-     "caption": "The mission eventually broadens out to the wider audience of Avengers fans and they are then invited to take part in the 360° viewing experience through the Gear VR headset via an app available in the Oculus VR store.",
-     "type": "video",
-     "src": "assets/vid/ff06b4_411dc154f6bb44c189866cd96f63fd5b.mp4",
-     "poster": "assets/vid/ff06b4_411dc154f6bb44c189866cd96f63fd5b.jpg"
-    },
-    {
-     "title": "Making it real",
-     "caption": "Samsung also rolled out a series of activities for retail, online and digital channels, as well as a special promotion where 1000 super fans were sent the briefcases seen in the films, containing an S6 preloaded with the 360-degree experience",
-     "type": "image",
-     "src": "assets/img/ff06b4_f38d080007c640f0be8b6e3bcb08a1f5-mv2.jpg",
-     "w": 1920,
-     "h": 1080
-    },
-    {
-     "title": "In-Theater TVCs",
-     "caption": "Promoting Samsung’s Galaxy phones in theaters alongside Marvel Studios’ release of “Avengers: Age of Ultron,” the 60-second spot transitions between detailed close-ups of Captain America’s shield, Thor’s hammer, Iron Man’s gauntlet, and Samsung phones",
-     "type": "video",
-     "src": "assets/vid/ff06b4_796080393d934bd7ad1749dc492a53ac.mp4",
-     "poster": "assets/vid/ff06b4_796080393d934bd7ad1749dc492a53ac.jpg"
-    }
-   ],
-   "subtitle": "Marvel Short Films + VR"
-  },
-  {
    "slug": "converse",
    "title": "Converse",
    "summary": "Four years shaping stories for one of the world’s most iconic canvases, a brand built on self-expression and the power of creativity to change the world.",
@@ -659,128 +368,115 @@
    "subtitle": "Brand Retrospective Reel"
   },
   {
-   "slug": "converse-im-a-goner",
-   "title": "Converse — I'm a Goner",
-   "summary": "Part of Converse's “Three Artists, One Song” series: an unlikely collaboration between Matt & Kim, Soulja Boy and Andrew W.K., released as a free download with a blood-soaked morgue dance party of a music video that premiered on MTV2.",
+   "slug": "good-will-dunkin",
+   "title": "Good Will Dunkin'",
+   "summary": "For Super Bowl LX, Dunkin' reimagined its iced coffee origin story as a lost 1995 sitcom pilot: Ben Affleck stars with Jennifer Aniston, Matt LeBlanc, Jason Alexander, Ted Danson, Alfonso Ribeiro, Jaleel White and Jasmine Guy — plus a Tom Brady cameo. Theme music composed by Jason Nitti in authentic 90s sitcom style.",
    "categories": [
     "campaign",
+    "music",
     "influencer"
    ],
    "details": [
     {
      "label": "Client",
-     "text": "Converse"
+     "text": "Dunkin'"
     },
     {
      "label": "Type",
-     "text": "Music Campaign, Branded Content"
+     "text": "Big Game Commercial, Celebrity Ensemble"
     },
     {
      "label": "Output",
-     "text": "Original song, Music video, Free download release"
+     "text": "Super Bowl LX spot “The Pilot”, Original 90s sitcom theme music"
     },
     {
      "label": "Industry",
-     "text": "Footwear, Apparel"
+     "text": "Food & Beverage"
     },
     {
      "label": "Agency",
-     "text": "Anomaly"
+     "text": "Artists Equity"
     }
    ],
-   "cover": "assets/img/converse-im-a-goner-cover.jpg",
+   "cover": "assets/img/good-will-dunkin-cover.jpg",
    "items": [
     {
-     "title": "I'm a Goner",
-     "caption": "Matt & Kim, Soulja Boy and Andrew W.K. rise from the dead to throw a raging dance party in a morgue. In other words, an afterlife party. Premiered on MTV2’s “Converse Band of Ballers”; the track was released as a free download on converse.com/music.",
+     "title": "The Pilot",
+     "caption": "A lost 1995 sitcom set at a Cambridge Dunkin' — equations scrawled on the shop windows, donut holes arranged in mathematical sequences, and something extraordinary hiding in plain sight. Period-correct sitcom theme song by Jason Nitti.",
      "type": "video",
-     "src": "assets/vid/converse-im-a-goner-01.mp4",
-     "poster": "assets/vid/converse-im-a-goner-01.jpg"
+     "src": "assets/vid/good-will-dunkin-01.mp4",
+     "poster": "assets/img/good-will-dunkin-cover.jpg"
     }
    ],
-   "subtitle": "Three Artists, One Song"
+   "subtitle": "Super Bowl Spot Music"
   },
   {
-   "slug": "innerframe",
-   "title": "INNERFRA.ME",
-   "subtitle": "Interactive Music Video",
-   "summary": "In 2014 I pitched Big Data a music video you could only watch with your eyes closed. The band was on board, but the scope was too big to build then, and the idea sat in a folder for twelve years.\n\nINNERFRA.ME locks a song inside a web page. Your webcam watches for one thing: open or closed. Shut your eyes and the track plays. Open them and the signal drops, then picks up from the exact moment you left when you close them again.\n\nThe screen gives you nothing. The footage comes from you. We spend all day being shown what to see; this asks for one song in the dark.",
+   "slug": "we-are-living-in-a-stimulation",
+   "title": "We Are Living in a Stimulation",
+   "summary": "I’ve spent most of my career inside creative systems — agencies, music, technology — and I kept noticing the same thing.\n\nFor some people, creativity isn’t inspiration. It’s compulsion.\n\nThis book isn’t about productivity or finding your muse. It’s an attempt to name the pattern behind creative compulsion, the cycle many of us live inside without realizing it.\n\nI wrote it mostly to understand myself. If it helps someone else feel a little less alone in the process, that’s enough.",
    "categories": [
     "nobrief",
-    "brand",
-    "music"
+    "brand"
    ],
    "details": [
     {
-     "label": "Type",
-     "text": "Interactive music video, web"
+     "label": "Project type",
+     "text": "Published Book — Kool Head Press, Atlanta"
     },
     {
      "label": "Role",
-     "text": "Concept, design, direction, build; composed the track"
+     "text": "Author, Cover & Interior Design"
     },
     {
-     "label": "Track",
-     "text": "“Mash Finale” (original)"
+     "label": "Typography",
+     "text": "OCR-B (system voice) + Freight Text Pro (testimony)"
     },
     {
-     "label": "Tools",
-     "text": "Claude Code; MediaPipe Face Landmarker (on-device), Three.js, Web Audio, TypeScript"
-    },
-    {
-     "label": "Privacy",
-     "text": "The camera feed never leaves the browser. Nothing is recorded or uploaded."
-    },
-    {
-     "label": "Platform",
-     "text": "One config file holds title, artist, audio and accent color, so any artist can drop in a song."
+     "label": "Framework",
+     "text": "The Echo Cycle: ⌁ Breach ⇌ Glitch ↻ Drift ⇒ Unleash"
     }
    ],
-   "cover": "assets/img/innerframe-cover.jpg",
-   "coverVideo": "assets/vid/innerframe-card.mp4",
-   "links": [
-    {
-     "label": "Visit innerfra.me ↗",
-     "url": "https://innerfra.me"
-    }
-   ],
+   "cover": "assets/img/walias-book-hero.jpg",
    "items": [
     {
-     "title": "The Origin",
-     "caption": "The 2014 deck. Closed Session was pitched as the only way to experience Big Data's next video. Two pieces survived the twelve years: the three-second eyes-closed calibration, and the idea of charting where you opened your eyes, which became the timeline on the session card.",
+     "title": "The Book",
+     "caption": "One part memoir, one part reframe. Not a book about finding your muse — a field guide for the people who don’t get inspired so much as infected: the bridge that cracks your ribs, the stranger’s laugh that becomes a protagonist, the lights still on at 2:17 AM. It names the pattern so the compulsion stops looking like chaos.",
      "type": "image",
-     "src": "assets/img/innerframe-origin.jpg"
+     "src": "assets/img/walias-book-hero.jpg",
+     "w": 3166,
+     "h": 2336
     },
     {
-     "title": "The Front Door",
-     "caption": "The URL is the logo. The page has one interaction: scroll to tune in. Progress decays when you stop, so getting in takes a moment of commitment. At lock, the page collapses like a CRT powering off. I built a cursor light and a cymatic ring for it and cut both, because they made the page about the effect.",
+     "title": "The Type System",
+     "caption": "Two voices, two typefaces. OCR-B — drawn in 1968 for machines to read — speaks as the Stimulation: chapter marks, diagnostics, the system addressing you. Freight Text Pro carries the human testimony underneath it. No ornament, no pull-quote theatrics; the argument is the tension between the two, set in type and left alone.",
+     "type": "image",
+     "src": "assets/img/walias-design-montage.jpg",
+     "w": 1920,
+     "h": 936
+    },
+    {
+     "title": "The Echo Cycle",
+     "caption": "The book’s core model, drawn as signal: ⌁ Breach, ⇌ Glitch, ↻ Drift, ⇒ Unleash. Each phase owns a glyph, and the glyphs recur through the interior as wayfinding — a notation system the reader learns the same way the author did: by repetition.",
+     "type": "image",
+     "src": "assets/img/walias-echo-cycle.jpg",
+     "w": 1400,
+     "h": 2064
+    },
+    {
+     "title": "Transmission",
+     "caption": "The book trailer — an excerpt from the chapter of the same name. Cut to transmit the book’s worldview rather than summarize it. Sound on.",
      "type": "video",
-     "src": "assets/vid/innerframe-tune.mp4",
-     "poster": "assets/img/innerframe-cover.jpg"
-    },
-    {
-     "title": "The Gate",
-     "caption": "A terminal narrator calibrates against your own eyes, measuring the open and closed baselines separately because everyone's eyes rest differently. The gate covers the whole track, start to finish. Open your eyes and the signal drops: “It's flatter out here. Close your eyes to keep dreaming.”",
-     "type": "image",
-     "src": "assets/img/innerframe-gate.jpg"
-    },
-    {
-     "title": "The Void",
-     "caption": "While your eyes are closed, smoke fills the black screen, and it clears the instant you open them. The listener never sees it. Anyone walking past the screen does.",
-     "type": "image",
-     "src": "assets/img/innerframe-void.jpg"
-    },
-    {
-     "title": "The Readout",
-     "caption": "When the song ends you get a session card: how many times you broke the spell, where on the timeline, and a Frame Readout of what you saw, in your own words. The card and the song both download.",
-     "type": "image",
-     "src": "assets/img/innerframe-readout.jpg",
-     "link": {
-      "label": "View the site ↗",
-      "url": "https://innerfra.me"
-     }
+     "src": "assets/vid/walias-trailer.mp4",
+     "poster": "assets/vid/walias-trailer.jpg"
     }
-   ]
+   ],
+   "links": [
+    {
+     "label": "Official Book Site →",
+     "url": "https://jasonnitti.com/stimulation"
+    }
+   ],
+   "subtitle": "Author + Book Design"
   },
   {
    "slug": "high-desert-cactus-vodka",
@@ -973,6 +669,155 @@
    "subtitle": "Global Campaign"
   },
   {
+   "slug": "innerframe",
+   "title": "INNERFRA.ME",
+   "subtitle": "Interactive Music Video",
+   "summary": "In 2014 I pitched Big Data a music video you could only watch with your eyes closed. The band was on board, but the scope was too big to build then, and the idea sat in a folder for twelve years.\n\nINNERFRA.ME locks a song inside a web page. Your webcam watches for one thing: open or closed. Shut your eyes and the track plays. Open them and the signal drops, then picks up from the exact moment you left when you close them again.\n\nThe screen gives you nothing. The footage comes from you. We spend all day being shown what to see; this asks for one song in the dark.",
+   "categories": [
+    "nobrief",
+    "brand",
+    "music"
+   ],
+   "details": [
+    {
+     "label": "Type",
+     "text": "Interactive music video, web"
+    },
+    {
+     "label": "Role",
+     "text": "Concept, design, direction, build; composed the track"
+    },
+    {
+     "label": "Track",
+     "text": "“Mash Finale” (original)"
+    },
+    {
+     "label": "Tools",
+     "text": "Claude Code; MediaPipe Face Landmarker (on-device), Three.js, Web Audio, TypeScript"
+    },
+    {
+     "label": "Privacy",
+     "text": "The camera feed never leaves the browser. Nothing is recorded or uploaded."
+    },
+    {
+     "label": "Platform",
+     "text": "One config file holds title, artist, audio and accent color, so any artist can drop in a song."
+    }
+   ],
+   "cover": "assets/img/innerframe-cover.jpg",
+   "coverVideo": "assets/vid/innerframe-card.mp4",
+   "links": [
+    {
+     "label": "Visit innerfra.me ↗",
+     "url": "https://innerfra.me"
+    }
+   ],
+   "items": [
+    {
+     "title": "The Origin",
+     "caption": "The 2014 deck. Closed Session was pitched as the only way to experience Big Data's next video. Two pieces survived the twelve years: the three-second eyes-closed calibration, and the idea of charting where you opened your eyes, which became the timeline on the session card.",
+     "type": "image",
+     "src": "assets/img/innerframe-origin.jpg"
+    },
+    {
+     "title": "The Front Door",
+     "caption": "The URL is the logo. The page has one interaction: scroll to tune in. Progress decays when you stop, so getting in takes a moment of commitment. At lock, the page collapses like a CRT powering off. I built a cursor light and a cymatic ring for it and cut both, because they made the page about the effect.",
+     "type": "video",
+     "src": "assets/vid/innerframe-tune.mp4",
+     "poster": "assets/img/innerframe-cover.jpg"
+    },
+    {
+     "title": "The Gate",
+     "caption": "A terminal narrator calibrates against your own eyes, measuring the open and closed baselines separately because everyone's eyes rest differently. The gate covers the whole track, start to finish. Open your eyes and the signal drops: “It's flatter out here. Close your eyes to keep dreaming.”",
+     "type": "image",
+     "src": "assets/img/innerframe-gate.jpg"
+    },
+    {
+     "title": "The Void",
+     "caption": "While your eyes are closed, smoke fills the black screen, and it clears the instant you open them. The listener never sees it. Anyone walking past the screen does.",
+     "type": "image",
+     "src": "assets/img/innerframe-void.jpg"
+    },
+    {
+     "title": "The Readout",
+     "caption": "When the song ends you get a session card: how many times you broke the spell, where on the timeline, and a Frame Readout of what you saw, in your own words. The card and the song both download.",
+     "type": "image",
+     "src": "assets/img/innerframe-readout.jpg",
+     "link": {
+      "label": "View the site ↗",
+      "url": "https://innerfra.me"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ibm-watson-phase-2",
+   "title": "Phase 2 - IBM Watson + Alex Da Kid",
+   "summary": "Keeping up with the thousands of new songs uploaded to the internet daily was impossible for music producer, Alex da Kid. So IBM helped him reinvent the process.",
+   "categories": [
+    "campaign",
+    "influencer"
+   ],
+   "details": [
+    {
+     "label": "Type",
+     "text": "Direct, B2B, Influencer"
+    },
+    {
+     "label": "Output",
+     "text": "Online videos, content partnerships, social, influencer launch event, album artwork, radio idents, media tour."
+    },
+    {
+     "label": "Industry",
+     "text": "Music, Technology, A.I."
+    },
+    {
+     "label": "Agency",
+     "text": "KidInAKorner, WPP"
+    }
+   ],
+   "cover": "assets/img/bd6ef591-f603-4025-9abc-ad0b73e2151b.jpg",
+   "items": [
+    {
+     "title": "Case Study",
+     "caption": "In our second phase of the IBM Watson x Alex Da Kid partnership, IBM Developer, Joshua Carr, worked closely with ADK to gain insight into his vision and sensibility to drive discovery. Carr created a custom Watson solution to aid Alex’s search. A technology and entertainment industry first, Watson learned the language of music from the producer’s natural speech.",
+     "type": "video",
+     "src": "assets/vid/ff06b4_515638eef80c457e95237dfb13d63c43.mp4",
+     "poster": "assets/vid/ff06b4_515638eef80c457e95237dfb13d63c43.jpg"
+    },
+    {
+     "title": "Short Film",
+     "caption": "The creation of “Go” set a new standard for the music industry at large. To identify the perfect artist for his collaboration—rather than employ century-old A&R methods or spend countless hours casing the internet for new voices—Alex enlisted the help of IBM Watson. The technology allowed Alex to work smarter and more efficiently to uncover talent, changing the concept of A&R forever.",
+     "type": "video",
+     "src": "assets/vid/ff06b4_1a2d99b47e9b497e883b7c6049f0c0f4.mp4",
+     "poster": "assets/vid/ff06b4_1a2d99b47e9b497e883b7c6049f0c0f4.jpg"
+    },
+    {
+     "title": "The Song - Alex Da Kid - Go ft. H.E.R., Rapsody",
+     "caption": "“Go” is said to be the first of many “game-changing moments” and singles that are birthed from using the Watson Artist Discovery Tool.",
+     "type": "video",
+     "src": "assets/vid/ff06b4_95e31bf9733e4f68a3a4c06bb7e8eda7.mp4",
+     "poster": "assets/vid/ff06b4_95e31bf9733e4f68a3a4c06bb7e8eda7.jpg"
+    },
+    {
+     "title": "",
+     "caption": "",
+     "type": "video",
+     "src": "assets/vid/ff06b4_469fa7bda65542c1b3bb210e6dc03822.mp4",
+     "poster": "assets/vid/ff06b4_469fa7bda65542c1b3bb210e6dc03822.jpg"
+    },
+    {
+     "title": "Go - Album Art",
+     "caption": "Concepted, designed, and produced the official album artwork for the release of the track.",
+     "type": "image",
+     "src": "assets/img/ff06b4_c9576787d36c4110a2da9dee173534a8-mv2.jpg",
+     "w": 640,
+     "h": 640
+    }
+   ],
+   "subtitle": "Music + AI Campaign, Pt. 2"
+  },
+  {
    "slug": "airheads-alvin-kamara",
    "title": "Airheads + Alvin Kamara",
    "summary": "Airheads launched a video series giving fans a peek behind the plays that make Alvin the most exciting offensive superhero in football.",
@@ -1088,6 +933,235 @@
     }
    ],
    "subtitle": "Content Series"
+  },
+  {
+   "slug": "rad-amplify",
+   "title": "RAD Amplify",
+   "summary": "The first direction was couture: the authority of a fashion house. I pivoted to the record label. A great label hears something before the market does, gives it a stage, and never becomes the artist. That is RAD Amplify’s work with creators.\n\nThe category dresses like software. I sampled twenty competitors: eighteen sit on white, twelve build on blue or violet. RAD Amplify sells judgment about culture, so the identity starts in the dark and takes its cues from music, publishing and the stage.\n\nThe idea is First Light, the hour before anyone else is up, when something has started to form and the market hasn’t seen it yet. A signal appears in the gap. Light breaks through the name. The word lifts. The point opens into a field.",
+   "categories": [
+    "brand"
+   ],
+   "details": [
+    {
+     "label": "Client",
+     "text": "RAD Amplify (a RAD Intel company)"
+    },
+    {
+     "label": "Type",
+     "text": "Brand Identity Refresh"
+    },
+    {
+     "label": "Output",
+     "text": "Lockup, mark, color, typography, fan graphic, 66-page brand book, web tokens, AI brand reference"
+    },
+    {
+     "label": "Role",
+     "text": "Creative Direction & Identity Design"
+    },
+    {
+     "label": "Typography",
+     "text": "Söhne Schmal, Tiempos Text, Founders Grotesk"
+    }
+   ],
+   "cover": "assets/img/rad-amplify-mark.jpg",
+   "items": [
+    {
+     "title": "The Gap",
+     "caption": "The mark came first. Two strokes rise toward each other and stop just short of meeting, and the eye puts a spark where nothing is drawn. It reads as a symbol first and a letter second. The signal is there before anyone agrees on what they are seeing.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-mark.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "The Cut",
+     "caption": "The mark’s left stroke, turned ninety degrees and driven through the name. It opens amplify at the p, and the spotlight comes through.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-cut.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "The Lockup",
+     "caption": "RAD above a lowercase amplify, cut through. Every measurement is a percentage of amplify’s ascender, so the lockup rebuilds exactly at any size. The letters never leave the baseline, and the diagonal still makes “ify” appear to rise. The word amplifies itself.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-lockup.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "Color",
+     "caption": "Six colors, weighted by how much of a composition each one carries. Obsidian is the field, because light needs somewhere to appear. Cue, the red, gets three percent and appears once. Champagne is reserved for light: the glow and the beam, never a flat fill.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-color.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "Type",
+     "caption": "Three typefaces, one job each. Söhne Schmal takes positions in compressed caps. Tiempos Text does the explaining. Founders Grotesk labels and measures, and the wordmark was cut from it.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-type.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "Voice",
+     "caption": "The brand speaks in two registers. The Outlaw names the enemy in eight words or fewer. The Sage follows with the proof, in sentence case. The enemy is a habit, never a competitor.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-voice.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "In Use: The Deck",
+     "caption": "A pitch slide built by the rules. One headline, one number, one red. The comparison sits beside the claim, and the source sits under the chart.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-deck.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "title": "In Use: The Stage",
+     "caption": "The system at 44 feet. On a keynote wall the fan opens from the cut, the center stays dark for the speaker, and the headline holds an outer third. RAD Amplify runs the light. Someone else stands in it.",
+     "type": "image",
+     "src": "assets/img/rad-amplify-stage.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "subtitle": "Brand Identity Refresh"
+  },
+  {
+   "slug": "converse-im-a-goner",
+   "title": "Converse — I'm a Goner",
+   "summary": "Part of Converse's “Three Artists, One Song” series: an unlikely collaboration between Matt & Kim, Soulja Boy and Andrew W.K., released as a free download with a blood-soaked morgue dance party of a music video that premiered on MTV2.",
+   "categories": [
+    "campaign",
+    "influencer"
+   ],
+   "details": [
+    {
+     "label": "Client",
+     "text": "Converse"
+    },
+    {
+     "label": "Type",
+     "text": "Music Campaign, Branded Content"
+    },
+    {
+     "label": "Output",
+     "text": "Original song, Music video, Free download release"
+    },
+    {
+     "label": "Industry",
+     "text": "Footwear, Apparel"
+    },
+    {
+     "label": "Agency",
+     "text": "Anomaly"
+    }
+   ],
+   "cover": "assets/img/converse-im-a-goner-cover.jpg",
+   "items": [
+    {
+     "title": "I'm a Goner",
+     "caption": "Matt & Kim, Soulja Boy and Andrew W.K. rise from the dead to throw a raging dance party in a morgue. In other words, an afterlife party. Premiered on MTV2’s “Converse Band of Ballers”; the track was released as a free download on converse.com/music.",
+     "type": "video",
+     "src": "assets/vid/converse-im-a-goner-01.mp4",
+     "poster": "assets/vid/converse-im-a-goner-01.jpg"
+    }
+   ],
+   "subtitle": "Three Artists, One Song"
+  },
+  {
+   "slug": "dunkings-2",
+   "title": "Dunkin' — DunKings 2",
+   "summary": "The sequel to DunKings: Ben Affleck's coffee-obsessed boy band returns for Super Bowl LIX, now recruiting his brother Casey Affleck and Jeremy Strong into the group, with cameo appearances from Bill Belichick, Druski, Kevin Smith, and Jason Mewes. The 60-second Big Game spot is a highlight reel pulled from a full seven-minute short film, “DunKings 2: The Movie,” which follows the band's quest to compete at Java Jam, a coffee-themed battle of the bands.\n\nI scored the film from start to finish, with additional cues and excerpts from Mophonics, the project's other music house.",
+   "categories": [
+    "campaign",
+    "music",
+    "influencer"
+   ],
+   "details": [
+    {
+     "label": "Client",
+     "text": "Dunkin'"
+    },
+    {
+     "label": "Type",
+     "text": "Big Game Commercial, Short Film"
+    },
+    {
+     "label": "Output",
+     "text": "Super Bowl LIX :60 spot + 7-minute short film “DunKings 2: The Movie”"
+    },
+    {
+     "label": "Talent",
+     "text": "Ben Affleck, Casey Affleck, Jeremy Strong, Bill Belichick, Druski, Kevin Smith, Jason Mewes"
+    },
+    {
+     "label": "Industry",
+     "text": "Food & Beverage"
+    },
+    {
+     "label": "Agency",
+     "text": "Artists Equity"
+    },
+    {
+     "label": "Role",
+     "text": "Music Composition & Production"
+    }
+   ],
+   "cover": "assets/vid/dunkings-2.jpg",
+   "items": [
+    {
+     "title": "DunKings 2",
+     "caption": "The boy band reunites, the lineup expands, and the battle of the bands escalates — Java Jam, Super Bowl LIX, and the full DunKings mythology, scored start to finish, with additional cues and excerpts from Mophonics.",
+     "type": "video",
+     "src": "assets/vid/dunkings-2.mp4",
+     "poster": "assets/vid/dunkings-2.jpg"
+    }
+   ],
+   "subtitle": "Super Bowl Spot Music"
+  },
+  {
+   "slug": "time-hopper",
+   "title": "Time Hopper",
+   "summary": "There are travel influencers, and then there’s the first time-traveling one, born from the unapologetic power of A.I.",
+   "categories": [
+    "campaign",
+    "influencer"
+   ],
+   "details": [
+    {
+     "label": "Type",
+     "text": "Influencer, Social"
+    },
+    {
+     "label": "Output",
+     "text": "Social, Content Partnerships, Influencer, A.I."
+    },
+    {
+     "label": "Industry",
+     "text": "Travel & Tourism"
+    },
+    {
+     "label": "Agency",
+     "text": "Sparkloft Media"
+    }
+   ],
+   "cover": "assets/img/ff06b4_d0e0f101559543268d35093e4dbc584f-mv2.jpg",
+   "items": [
+    {
+     "title": "Meet Time Hopper",
+     "caption": "Time Hopper is Sparkloft Media’s unapologetically A.I. travel influencer. A time-hopping rabbit who explores the past and future to make history trend again. Instead of blurring the line between human and synthetic, Hopper embraces his artificial identity to show how destinations can use A.I. responsibly, creatively, and transparently. Blending humor, cultural insight, and historical storytelling, the project redefines influencer marketing for the post-human era, a proof-of-concept where technology becomes a collaborator, not an impostor, and authenticity comes from intention, not illusion.",
+     "type": "video",
+     "src": "assets/vid/ff06b4_19cbaacefcaa4ff4aae7aedaf2fb4877.mp4",
+     "poster": "assets/vid/ff06b4_19cbaacefcaa4ff4aae7aedaf2fb4877.jpg"
+    }
+   ],
+   "subtitle": "AI Travel Influencer Series"
   },
   {
    "slug": "airheads-bigger-air-bigger-games",
@@ -1268,85 +1342,71 @@
    "subtitle": "Brand Campaign"
   },
   {
-   "slug": "rheem-key-bass",
-   "title": "Rheem Key Bass - Behind the Series",
-   "summary": "As a unique tribute to Rheem’s history of innovation in engineering, the series features music crafted on a vintage Rheem Key bass synthesizer.",
+   "slug": "dunkin",
+   "title": "Dunkin'",
+   "summary": "Crafting the Dunkin sound with their new agency, Artist Equity",
    "categories": [
-    "music",
     "campaign",
+    "music",
     "influencer"
    ],
    "details": [
     {
      "label": "Client",
-     "text": "Rheem (click thumbnails for case study)"
+     "text": "Dunkin' (Click thumbnails for case study)"
     },
     {
      "label": "Type",
-     "text": "Promotional Content, Music Composition"
+     "text": "Campaign"
     },
     {
      "label": "Output",
-     "text": "Documentary Film, Original Song, Episodic Content Series"
-    },
-    {
-     "label": "Industry",
-     "text": "Home Improvement"
+     "text": "Music composition and production"
     },
     {
      "label": "Agency",
-     "text": "Goods & Services"
+     "text": "Artist Equity"
     }
    ],
-   "cover": "assets/img/e9f208de-1fc3-4560-97cf-e61b702993a5.jpg",
+   "cover": "assets/img/ff06b4_f5e27066e65244aeb46a80fff655e5f0-mv2.jpg",
    "items": [
     {
-     "title": "EQUIP starring Mike Henry",
-     "caption": "Rheem aims to equip plumbers with the knowledge and confidence they need to advocate for and install the latest in water heating tech. In order to help position plumbers as informed experts in a growing market, we created EQUIP, a video series designed to empower plumbers with with the latest insights on water heaters.",
-     "type": "image",
-     "src": "assets/img/ff06b4_1f55172c15314c40adee2e2ba9ad0da5-mv2.jpg",
-     "w": 1920,
-     "h": 1080
-    },
-    {
-     "title": "A Musical Twist",
-     "caption": "While filming the EQUIP series, I discovered that Rheem had a quirky piece of history—they once made synthesizers like the vintage Key Bass. So why not create the series' music using a vintage Rheem Key bass synthesizer, as a unique tribute to Rheem’s history of innovation in engineering?",
-     "type": "image",
-     "src": "assets/img/ff06b4_cb4e1920a4bb4095aed54d357d92c8ca-mv2.jpg",
-     "w": 1920,
-     "h": 1080
-    },
-    {
-     "title": "Vintage Test Drive",
-     "caption": "I searched and got my hands on an original Key Bass. Here I am giving it a test drive.",
+     "title": "DunKings",
+     "caption": "This campaign debuted during the 2024 Grammy Awards and continued with a Super Bowl ad. It featured Ben Affleck and Matt Damon as members of the fictional band \"The DunKings,\" with cameos from celebrities like Tom Brady, Jennifer Lopez, and Jack Harlow. This campaign set a humorous tone, blending pop culture with Dunkin's brand identity\n\nTrack by Jason Nitti",
      "type": "video",
-     "src": "assets/vid/ff06b4_6bf3b54bc458420da1862391c2952dbc.mp4",
-     "poster": "assets/vid/ff06b4_6bf3b54bc458420da1862391c2952dbc.jpg"
+     "src": "assets/vid/ff06b4_898329a98e1c413abe67c3960dd96dd9.mp4",
+     "poster": "assets/vid/ff06b4_898329a98e1c413abe67c3960dd96dd9.jpg"
     },
     {
-     "title": "The Composer",
-     "caption": "When it came to composing the music for the EQUIP series, we wanted the best. So we commissed a living musical prodigy: Adam Jaffe\n\nClassically trained pianist\n\nwent to Carnegie Mellon\n\nFulbright scholar in Paris\n\nProfessional harpsichordist in The Netherlands\n\nSpeaks 3 languages fluently\n\ncan recite the entire periodic table of elements in record time. Did so on NPR one time.\n\nKnows every lyric to every Metallica song",
-     "type": "image",
-     "src": "assets/img/ff06b4_c0435afef86545edb4e0d9df67dec103-mv2.jpg",
-     "w": 1920,
-     "h": 1080
-    },
-    {
-     "title": "The Doc",
-     "caption": "We wanted to tell the story of the music behind the series. We made a documentary through the \"ears\" of our composer, Adam Jaffe",
+     "title": "\"Ben got them beats\"",
+     "caption": "In the DunKings campaign, Ben Affleck humorously takes on the role of an aspiring pop star, playing himself with big dreams of breaking into the music industry. His backstory in the campaign is that he’s determined to make it as a singer. I had the pleasure of making Ben a library of beats to help kick off his career.",
      "type": "video",
-     "src": "assets/vid/ff06b4_5568b62ca5844003be349394826d10c8.mp4",
-     "poster": "assets/vid/ff06b4_5568b62ca5844003be349394826d10c8.jpg"
+     "src": "assets/vid/ff06b4_fef7ead0b1c449c1a43d338615ee65e5.mp4",
+     "poster": "assets/vid/ff06b4_fef7ead0b1c449c1a43d338615ee65e5.jpg"
     },
     {
-     "title": "Bringing it all together",
-     "caption": "So kick back and enjoy episode 1 of the EQUIP series with music powered by Rheem.",
+     "title": "Dunkin'Terns - Summer",
+     "caption": "The Dunkin’ Iced EP, featuring Joey Fatone and A.J. McLean as the Iced Boys, was launched as part of Dunkin’s summer Dunkin’Terns campaign. This five-track EP, available on Spotify, is inspired by Dunkin's iced beverage lineup, with each song celebrating different iced drinks like the Dunkin' Iced Coffee, Refreshers, and SPARKD’ Energy. \n\nMusic by Jason Nitti",
      "type": "video",
-     "src": "assets/vid/ff06b4_cf543d08bb9f41f790e322ab6c93ec2c.mp4",
-     "poster": "assets/vid/ff06b4_cf543d08bb9f41f790e322ab6c93ec2c.jpg"
+     "src": "assets/vid/ff06b4_9f7821375dff49ecab67ef5aa7e289d9.mp4",
+     "poster": "assets/vid/ff06b4_9f7821375dff49ecab67ef5aa7e289d9.jpg"
+    },
+    {
+     "title": "Dunkalatte - Fall",
+     "caption": "In the fall of 2024, Dunkin’ introduced the Dunkalatte, a new beverage inspired by Rhode Island’s coffee milk. The campaign stars Kristen Wiig, who brings her comedic flair to a series of ads that highlight the unique flavor of this limited-time drink. Check out the delicious sax.",
+     "type": "video",
+     "src": "assets/vid/ff06b4_ed69f5b5754f4725850f902ae08f0764.mp4",
+     "poster": "assets/vid/ff06b4_ed69f5b5754f4725850f902ae08f0764.jpg"
+    },
+    {
+     "title": "Dunkalatte - Product",
+     "caption": "Music by Jason Nitti",
+     "type": "video",
+     "src": "assets/vid/ff06b4_d1c25872f6284b019b611a7d1e832e3a.mp4",
+     "poster": "assets/vid/ff06b4_d1c25872f6284b019b611a7d1e832e3a.jpg"
     }
    ],
-   "subtitle": "Soundtrack + Documentary"
+   "subtitle": "Crafting the Dunkin' Sound"
   },
   {
    "slug": "hulu-craig-robinson",
@@ -1395,154 +1455,45 @@
    "subtitle": "Original Song"
   },
   {
-   "slug": "hes-craig",
-   "title": "Hulu + Craig Robinson",
-   "summary": "The Season 3 opener for Hulu's Your Attention Please needed a theme worthy of its host: Craig Robinson, reimagined as a mystical mountain-dwelling music man, holding court in a neon-lit cave with a yeti for a sidekick.\n\nI scored and produced “He's Craig,” the episode's theme song and intro sequence — the character's whole absurd mythology, set to music.",
+   "slug": "ecolab-x-prostart",
+   "title": "Ecolab x Prostart",
+   "summary": "Ecolab set out to make a bold statement at the NRA Show and their signature Sunday Spotlight event, choosing to honor the next generation of culinary leaders.",
    "categories": [
-    "music",
-    "influencer"
+    "campaign"
    ],
    "details": [
     {
      "label": "Client",
-     "text": "Hulu"
+     "text": "Ecolab"
     },
     {
      "label": "Type",
-     "text": "Branded Entertainment, Music"
+     "text": "Partnership, Event"
     },
     {
      "label": "Output",
-     "text": "Original song “He's Craig,” Season 3 episode intro sequence"
-    },
-    {
-     "label": "Talent",
-     "text": "Craig Robinson"
+     "text": "Documentary Film"
     },
     {
      "label": "Industry",
-     "text": "Streaming, Entertainment"
+     "text": "Sanitation Solutions"
     },
     {
-     "label": "Role",
-     "text": "Music Composition & Production"
+     "label": "Agency",
+     "text": "Goods & Services"
     }
    ],
-   "cover": "assets/vid/hes-craig.jpg",
-   "links": [
-    {
-     "label": "Watch the Full Episode →",
-     "url": "https://www.youtube.com/watch?v=9S2Un5HT7dg"
-    }
-   ],
+   "cover": "assets/img/9e127d64-b59d-4c4a-8982-601a61ff1ea2.jpg",
    "items": [
     {
-     "title": "He's Craig",
-     "caption": "Deep in the mountainous city, Craig holds court: piano by firelight, a yeti roommate, a neon sign that just says his name. The theme song does what a cold open should — it tells you exactly what kind of show this is before anyone says a word.",
+     "title": "Ecolab x ProStart",
+     "caption": "Ecolab, a global leader in water, hygiene, and energy technologies, is committed to creating a cleaner, safer, and healthier world. Their partnership with ProStart showcases this mission by empowering the next generation of culinary talent.\n\nEcolab set out to make a bold statement at the NRA Show and their signature Sunday Spotlight event, choosing to honor the next generation of culinary leaders. This documentary follows the journey of ProStart students from Badger High as they compete in national culinary and management challenges, bringing their passion and diverse cultural flavors to life. The film debuted at an unforgettable gala, where guests experienced the students' winning dishes firsthand at a pop-up restaurant designed and curated entirely by the students—an inspiring blend of mentorship, tradition, and innovation.",
      "type": "video",
-     "src": "assets/vid/hes-craig.mp4",
-     "poster": "assets/vid/hes-craig.jpg"
+     "src": "assets/vid/ff06b4_627c3076f381464594f3fadd6082d192.mp4",
+     "poster": "assets/vid/ff06b4_627c3076f381464594f3fadd6082d192.jpg"
     }
    ],
-   "subtitle": "He's Craig Theme Song"
-  },
-  {
-   "slug": "rad-amplify",
-   "title": "RAD Amplify",
-   "summary": "The first direction was couture: the authority of a fashion house. I pivoted to the record label. A great label hears something before the market does, gives it a stage, and never becomes the artist. That is RAD Amplify’s work with creators.\n\nThe category dresses like software. I sampled twenty competitors: eighteen sit on white, twelve build on blue or violet. RAD Amplify sells judgment about culture, so the identity starts in the dark and takes its cues from music, publishing and the stage.\n\nThe idea is First Light, the hour before anyone else is up, when something has started to form and the market hasn’t seen it yet. A signal appears in the gap. Light breaks through the name. The word lifts. The point opens into a field.",
-   "categories": [
-    "brand"
-   ],
-   "details": [
-    {
-     "label": "Client",
-     "text": "RAD Amplify (a RAD Intel company)"
-    },
-    {
-     "label": "Type",
-     "text": "Brand Identity Refresh"
-    },
-    {
-     "label": "Output",
-     "text": "Lockup, mark, color, typography, fan graphic, 66-page brand book, web tokens, AI brand reference"
-    },
-    {
-     "label": "Role",
-     "text": "Creative Direction & Identity Design"
-    },
-    {
-     "label": "Typography",
-     "text": "Söhne Schmal, Tiempos Text, Founders Grotesk"
-    }
-   ],
-   "cover": "assets/img/rad-amplify-mark.jpg",
-   "items": [
-    {
-     "title": "The Gap",
-     "caption": "The mark came first. Two strokes rise toward each other and stop just short of meeting, and the eye puts a spark where nothing is drawn. It reads as a symbol first and a letter second. The signal is there before anyone agrees on what they are seeing.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-mark.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "title": "The Cut",
-     "caption": "The mark’s left stroke, turned ninety degrees and driven through the name. It opens amplify at the p, and the spotlight comes through.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-cut.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "title": "The Lockup",
-     "caption": "RAD above a lowercase amplify, cut through. Every measurement is a percentage of amplify’s ascender, so the lockup rebuilds exactly at any size. The letters never leave the baseline, and the diagonal still makes “ify” appear to rise. The word amplifies itself.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-lockup.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "title": "Color",
-     "caption": "Six colors, weighted by how much of a composition each one carries. Obsidian is the field, because light needs somewhere to appear. Cue, the red, gets three percent and appears once. Champagne is reserved for light: the glow and the beam, never a flat fill.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-color.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "title": "Type",
-     "caption": "Three typefaces, one job each. Söhne Schmal takes positions in compressed caps. Tiempos Text does the explaining. Founders Grotesk labels and measures, and the wordmark was cut from it.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-type.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "title": "Voice",
-     "caption": "The brand speaks in two registers. The Outlaw names the enemy in eight words or fewer. The Sage follows with the proof, in sentence case. The enemy is a habit, never a competitor.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-voice.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "title": "In Use: The Deck",
-     "caption": "A pitch slide built by the rules. One headline, one number, one red. The comparison sits beside the claim, and the source sits under the chart.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-deck.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "title": "In Use: The Stage",
-     "caption": "The system at 44 feet. On a keynote wall the fan opens from the cut, the center stays dark for the speaker, and the headline holds an outer third. RAD Amplify runs the light. Someone else stands in it.",
-     "type": "image",
-     "src": "assets/img/rad-amplify-stage.jpg",
-     "w": 1600,
-     "h": 900
-    }
-   ],
-   "subtitle": "Brand Identity Refresh"
+   "subtitle": "Documentary Film"
   },
   {
    "slug": "softshox",
@@ -1627,47 +1578,6 @@
    "subtitle": "Logo + Identity"
   },
   {
-   "slug": "ecolab-x-prostart",
-   "title": "Ecolab x Prostart",
-   "summary": "Ecolab set out to make a bold statement at the NRA Show and their signature Sunday Spotlight event, choosing to honor the next generation of culinary leaders.",
-   "categories": [
-    "campaign"
-   ],
-   "details": [
-    {
-     "label": "Client",
-     "text": "Ecolab"
-    },
-    {
-     "label": "Type",
-     "text": "Partnership, Event"
-    },
-    {
-     "label": "Output",
-     "text": "Documentary Film"
-    },
-    {
-     "label": "Industry",
-     "text": "Sanitation Solutions"
-    },
-    {
-     "label": "Agency",
-     "text": "Goods & Services"
-    }
-   ],
-   "cover": "assets/img/9e127d64-b59d-4c4a-8982-601a61ff1ea2.jpg",
-   "items": [
-    {
-     "title": "Ecolab x ProStart",
-     "caption": "Ecolab, a global leader in water, hygiene, and energy technologies, is committed to creating a cleaner, safer, and healthier world. Their partnership with ProStart showcases this mission by empowering the next generation of culinary talent.\n\nEcolab set out to make a bold statement at the NRA Show and their signature Sunday Spotlight event, choosing to honor the next generation of culinary leaders. This documentary follows the journey of ProStart students from Badger High as they compete in national culinary and management challenges, bringing their passion and diverse cultural flavors to life. The film debuted at an unforgettable gala, where guests experienced the students' winning dishes firsthand at a pop-up restaurant designed and curated entirely by the students—an inspiring blend of mentorship, tradition, and innovation.",
-     "type": "video",
-     "src": "assets/vid/ff06b4_627c3076f381464594f3fadd6082d192.mp4",
-     "poster": "assets/vid/ff06b4_627c3076f381464594f3fadd6082d192.jpg"
-    }
-   ],
-   "subtitle": "Documentary Film"
-  },
-  {
    "slug": "cart-com",
    "title": "Cart.com",
    "summary": "Cart.com wanted to work with companies they thought were cool and progressive, so we captured a voice that would tap into the language of modern culture to appeal to these types of brands",
@@ -1733,42 +1643,85 @@
    "subtitle": "Brand Voice"
   },
   {
-   "slug": "time-hopper",
-   "title": "Time Hopper",
-   "summary": "There are travel influencers, and then there’s the first time-traveling one, born from the unapologetic power of A.I.",
+   "slug": "rheem-key-bass",
+   "title": "Rheem Key Bass - Behind the Series",
+   "summary": "As a unique tribute to Rheem’s history of innovation in engineering, the series features music crafted on a vintage Rheem Key bass synthesizer.",
    "categories": [
+    "music",
     "campaign",
     "influencer"
    ],
    "details": [
     {
+     "label": "Client",
+     "text": "Rheem (click thumbnails for case study)"
+    },
+    {
      "label": "Type",
-     "text": "Influencer, Social"
+     "text": "Promotional Content, Music Composition"
     },
     {
      "label": "Output",
-     "text": "Social, Content Partnerships, Influencer, A.I."
+     "text": "Documentary Film, Original Song, Episodic Content Series"
     },
     {
      "label": "Industry",
-     "text": "Travel & Tourism"
+     "text": "Home Improvement"
     },
     {
      "label": "Agency",
-     "text": "Sparkloft Media"
+     "text": "Goods & Services"
     }
    ],
-   "cover": "assets/img/ff06b4_d0e0f101559543268d35093e4dbc584f-mv2.jpg",
+   "cover": "assets/img/e9f208de-1fc3-4560-97cf-e61b702993a5.jpg",
    "items": [
     {
-     "title": "Meet Time Hopper",
-     "caption": "Time Hopper is Sparkloft Media’s unapologetically A.I. travel influencer. A time-hopping rabbit who explores the past and future to make history trend again. Instead of blurring the line between human and synthetic, Hopper embraces his artificial identity to show how destinations can use A.I. responsibly, creatively, and transparently. Blending humor, cultural insight, and historical storytelling, the project redefines influencer marketing for the post-human era, a proof-of-concept where technology becomes a collaborator, not an impostor, and authenticity comes from intention, not illusion.",
+     "title": "EQUIP starring Mike Henry",
+     "caption": "Rheem aims to equip plumbers with the knowledge and confidence they need to advocate for and install the latest in water heating tech. In order to help position plumbers as informed experts in a growing market, we created EQUIP, a video series designed to empower plumbers with with the latest insights on water heaters.",
+     "type": "image",
+     "src": "assets/img/ff06b4_1f55172c15314c40adee2e2ba9ad0da5-mv2.jpg",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "title": "A Musical Twist",
+     "caption": "While filming the EQUIP series, I discovered that Rheem had a quirky piece of history—they once made synthesizers like the vintage Key Bass. So why not create the series' music using a vintage Rheem Key bass synthesizer, as a unique tribute to Rheem’s history of innovation in engineering?",
+     "type": "image",
+     "src": "assets/img/ff06b4_cb4e1920a4bb4095aed54d357d92c8ca-mv2.jpg",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "title": "Vintage Test Drive",
+     "caption": "I searched and got my hands on an original Key Bass. Here I am giving it a test drive.",
      "type": "video",
-     "src": "assets/vid/ff06b4_19cbaacefcaa4ff4aae7aedaf2fb4877.mp4",
-     "poster": "assets/vid/ff06b4_19cbaacefcaa4ff4aae7aedaf2fb4877.jpg"
+     "src": "assets/vid/ff06b4_6bf3b54bc458420da1862391c2952dbc.mp4",
+     "poster": "assets/vid/ff06b4_6bf3b54bc458420da1862391c2952dbc.jpg"
+    },
+    {
+     "title": "The Composer",
+     "caption": "When it came to composing the music for the EQUIP series, we wanted the best. So we commissed a living musical prodigy: Adam Jaffe\n\nClassically trained pianist\n\nwent to Carnegie Mellon\n\nFulbright scholar in Paris\n\nProfessional harpsichordist in The Netherlands\n\nSpeaks 3 languages fluently\n\ncan recite the entire periodic table of elements in record time. Did so on NPR one time.\n\nKnows every lyric to every Metallica song",
+     "type": "image",
+     "src": "assets/img/ff06b4_c0435afef86545edb4e0d9df67dec103-mv2.jpg",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "title": "The Doc",
+     "caption": "We wanted to tell the story of the music behind the series. We made a documentary through the \"ears\" of our composer, Adam Jaffe",
+     "type": "video",
+     "src": "assets/vid/ff06b4_5568b62ca5844003be349394826d10c8.mp4",
+     "poster": "assets/vid/ff06b4_5568b62ca5844003be349394826d10c8.jpg"
+    },
+    {
+     "title": "Bringing it all together",
+     "caption": "So kick back and enjoy episode 1 of the EQUIP series with music powered by Rheem.",
+     "type": "video",
+     "src": "assets/vid/ff06b4_cf543d08bb9f41f790e322ab6c93ec2c.mp4",
+     "poster": "assets/vid/ff06b4_cf543d08bb9f41f790e322ab6c93ec2c.jpg"
     }
    ],
-   "subtitle": "AI Travel Influencer Series"
+   "subtitle": "Soundtrack + Documentary"
   },
   {
    "slug": "heavily-vs-ryan-whitby",
@@ -1810,6 +1763,58 @@
     }
    ],
    "subtitle": "Music + Code Project"
+  },
+  {
+   "slug": "hes-craig",
+   "title": "Hulu + Craig Robinson",
+   "summary": "The Season 3 opener for Hulu's Your Attention Please needed a theme worthy of its host: Craig Robinson, reimagined as a mystical mountain-dwelling music man, holding court in a neon-lit cave with a yeti for a sidekick.\n\nI scored and produced “He's Craig,” the episode's theme song and intro sequence — the character's whole absurd mythology, set to music.",
+   "categories": [
+    "music",
+    "influencer"
+   ],
+   "details": [
+    {
+     "label": "Client",
+     "text": "Hulu"
+    },
+    {
+     "label": "Type",
+     "text": "Branded Entertainment, Music"
+    },
+    {
+     "label": "Output",
+     "text": "Original song “He's Craig,” Season 3 episode intro sequence"
+    },
+    {
+     "label": "Talent",
+     "text": "Craig Robinson"
+    },
+    {
+     "label": "Industry",
+     "text": "Streaming, Entertainment"
+    },
+    {
+     "label": "Role",
+     "text": "Music Composition & Production"
+    }
+   ],
+   "cover": "assets/vid/hes-craig.jpg",
+   "links": [
+    {
+     "label": "Watch the Full Episode →",
+     "url": "https://www.youtube.com/watch?v=9S2Un5HT7dg"
+    }
+   ],
+   "items": [
+    {
+     "title": "He's Craig",
+     "caption": "Deep in the mountainous city, Craig holds court: piano by firelight, a yeti roommate, a neon sign that just says his name. The theme song does what a cold open should — it tells you exactly what kind of show this is before anyone says a word.",
+     "type": "video",
+     "src": "assets/vid/hes-craig.mp4",
+     "poster": "assets/vid/hes-craig.jpg"
+    }
+   ],
+   "subtitle": "He's Craig Theme Song"
   },
   {
    "slug": "stereo-melon-studios",

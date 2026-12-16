@@ -258,6 +258,8 @@ nav.main a.writing:hover { color: #34f5b2; text-shadow: 0 0 10px rgba(52, 245, 1
 .about .bio { max-width: 640px; }
 .about h1 { font-size: clamp(24px, 4vw, 36px); margin: 0 0 24px; }
 .about p { font-size: 15px; line-height: 1.8; margin: 0 0 20px; }
+.about .bio p a { text-decoration: underline; text-decoration-color: var(--ink-2); text-underline-offset: 3px; }
+.about .bio p a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 .about .links { margin-top: 30px; display: flex; gap: 14px; font-size: 12px; text-transform: uppercase; }
 .about .links a { border: 1px solid var(--line); padding: 8px 16px; border-radius: 999px; color: var(--ink-2); }
 .about .links a:hover { color: var(--ink); border-color: var(--ink-2); }
