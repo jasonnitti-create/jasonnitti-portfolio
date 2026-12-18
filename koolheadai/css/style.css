@@ -29,7 +29,7 @@ h1{font-size:min(7.85vw,12.1svh);margin:0 0 clamp(26px,3.25vw,72px) -.052em}
 .tri{width:.8em;height:.9em}.watch .tri{transition:transform .2s}.watch:hover .tri{transform:translateX(3px)}
 time,.mini,.running,footer,.screenbar{font-size:clamp(13px,.96vw,18px);font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:.015em}
 time{opacity:.78;margin-left:.3em}
-.transport{display:grid;place-items:center;height:42px;width:46px;position:relative;margin-right:-12px}.transport:before{content:"";position:absolute;width:1px;height:17px;background:#ffffff65;left:-5px}.transport svg{width:16px}
+.transport{display:grid;place-items:center;height:42px;width:46px;position:relative;margin-right:-12px}.transport svg{width:16px}
 .transport .tri,.transport.paused .bars{display:none}.transport.paused .tri{display:block}
 .meter{position:absolute;inset:auto 0 0;height:3px;background:var(--accent);transform-origin:left;transform:scaleX(0)}
 .paper{background:var(--paper);color:var(--ink);--rule:#c5c1b7}.dark{background:var(--ink);--rule:#565652}
