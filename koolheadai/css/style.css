@@ -149,3 +149,9 @@ details{padding-top:16px;margin-top:1em;font-size:20px}details::details-content{
 .strip{margin-top:70px}.strip img{height:280px}#how .strip img{height:220px}
 #how dl{font-size:22px}#how dl>div{padding:.75em 0}#estimate dl>div{padding:.7em 0}#brief{display:flex;flex-direction:column;padding-bottom:0!important}#brief>.frame{width:100%;margin:0 auto}#brief .bio{padding-block:46px;margin:auto calc(-1 * var(--pad)) 0}#brief .bio .line{display:inline-block!important}#brief footer{margin-top:75px}
 }
+/* What it takes: the titles show, each detail opens on click */
+.fold details{margin:0;border-top:1px solid var(--rule);font-size:1em}
+.fold details:last-child{border-bottom:1px solid var(--rule)}
+.fold summary{font-size:1em;font-weight:600;letter-spacing:-.032em;padding:1.05em 0;gap:1em;min-height:0}
+.fold p{margin:0 0 1.2em;max-width:34em;color:#494842}
+@media print{.fold summary{display:flex!important}.fold summary:after{display:none}}
