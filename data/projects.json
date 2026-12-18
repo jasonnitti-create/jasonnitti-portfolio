@@ -963,7 +963,7 @@
      "text": "Söhne Schmal, Tiempos Text, Founders Grotesk"
     }
    ],
-   "cover": "assets/img/rad-amplify-mark.jpg",
+   "cover": "assets/img/rad-amplify-cover.jpg",
    "items": [
     {
      "title": "The Gap",
@@ -1022,10 +1022,10 @@
      "h": 900
     },
     {
-     "title": "In Use: The Stage",
-     "caption": "The system at 44 feet. On a keynote wall the fan opens from the cut, the center stays dark for the speaker, and the headline holds an outer third. RAD Amplify runs the light. Someone else stands in it.",
+     "title": "Six Records, One House",
+     "caption": "The system as a label would release it. Six sleeves, each with a catalogue number: the mark in light, the worn wordmark, a headline, the fan in Cue, the creator frame, light in the frame. RAD Amplify runs the light. Someone else stands in it.",
      "type": "image",
-     "src": "assets/img/rad-amplify-stage.jpg",
+     "src": "assets/img/rad-amplify-system.jpg",
      "w": 1600,
      "h": 900
     }
