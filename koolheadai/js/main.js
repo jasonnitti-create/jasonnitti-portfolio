@@ -10,7 +10,7 @@ function mark(){
   const active = sections.filter(s=>s.getBoundingClientRect().top<=innerHeight*.45).pop();
   let id=active?.id;
   if(innerHeight+scrollY>=document.documentElement.scrollHeight-8) id='brief';
-  if(['how','production','estimate'].includes(id)) id='judgment';
+  if(['how','limits','production','estimate'].includes(id)) id='judgment';
   for(const link of all('.mast nav a')){
     if(link.hash==='#'+id) link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
