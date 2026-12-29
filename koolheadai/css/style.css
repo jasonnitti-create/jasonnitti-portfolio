@@ -155,3 +155,16 @@ details{padding-top:16px;margin-top:1em;font-size:20px}details::details-content{
 .fold summary{font-size:1em;font-weight:600;letter-spacing:-.032em;padding:1.05em 0;gap:1em;min-height:0}
 .fold p{margin:0 0 1.2em;max-width:34em;color:#494842}
 @media print{.fold summary{display:flex!important}.fold summary:after{display:none}}
+/* Print: every sheet is a fixed 1080px page, so the two long How it works
+   sheets are fitted here. The eight limits run in two columns of four and the
+   production rows set a little tighter. Screen layout is untouched. */
+@media print{
+#limits .spread{grid-template-columns:.6fr 1.4fr}
+#limits .fold{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:56px;font-size:20px}
+#limits .fold details{padding-top:0}
+#limits .fold details:nth-child(4){border-bottom:1px solid var(--rule)}
+#limits .fold summary{padding:.75em 0}
+#limits .fold p{margin-bottom:.95em;max-width:none}
+#production dl{font-size:22px}
+#production dl>div{grid-template-columns:23% 1fr;gap:4%;padding:.7em 0}
+}

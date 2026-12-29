@@ -110,6 +110,15 @@ nav.main a.writing:hover { color: #34f5b2; text-shadow: 0 0 10px rgba(52, 245, 1
 }
 .searchbox input:focus { border-color: var(--accent); }
 .count-line { color: var(--ink-2); font-size: 11px; padding: 6px 0 0; text-transform: uppercase; }
+/* pointer to the Kool Head site; main.js shows it only for a Kool Head search */
+.discover {
+  display: inline-block; margin-top: 14px;
+  font-size: 12px; text-transform: uppercase; letter-spacing: .04em;
+  border: 1px solid var(--accent); color: var(--accent);
+  padding: 7px 16px; border-radius: 999px; transition: all .15s ease;
+}
+.discover[hidden] { display: none; }
+.discover:hover { background: var(--accent); color: var(--bg); }
 
 /* ---------- index grid ---------- */
 .grid {
@@ -278,4 +287,12 @@ footer.site a:hover { color: var(--ink); }
   .searchbox { margin-left: 0; width: 100%; }
   .searchbox input { width: 100%; }
   .navbtn { width: 36px; height: 52px; font-size: 16px; }
+}
+/* narrowest phones: keep the header row inside the screen (it ran wider
+   than the viewport below about 380px and the page scrolled sideways) */
+@media (max-width: 380px) {
+  .site-bar { gap: 8px; }
+  .brand { font-size: 13px; }
+  nav.main { gap: 8px; font-size: 11px; }
+  #themeToggle { padding: 4px 6px; font-size: 10px; }
 }

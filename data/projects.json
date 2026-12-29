@@ -39,6 +39,10 @@
   {
    "key": "nobrief",
    "label": "No Brief"
+  },
+  {
+   "key": "ai",
+   "label": "AI"
   }
  ],
  "projects": [
@@ -48,7 +52,8 @@
    "summary": "Demonstrating the possibilities of IBM Watson in creative industries, like music, allowed IBM’s core business audience and tech-minded millennials to imagine what IBM could do for their business.",
    "categories": [
     "campaign",
-    "influencer"
+    "influencer",
+    "ai"
    ],
    "details": [
     {
@@ -193,7 +198,8 @@
    "subtitle": "Higgsfield Festival Short",
    "summary": "A funeral procession goes off course, and a grandfather takes the long way to the Pacific. On the I-5 above Trestles the hearse clips a camper van's cargo, the coffin opens on the asphalt, and a seventy-eight-year-old man in a good suit lands on a stranger's surfboard. He rides eight lanes of Southern California traffic to the sea. His eyes never open.\n\nHe's seventy-eight on purpose. A man in his forties leaves a widow and small children, and the audience does that math. A long life everyone saw ending is grief people can survive, and survivable grief is the only thing that gives them permission to laugh.\n\nI wrote, directed and edited the film for the Higgsfield Global Film Festival, generated every shot in Higgsfield Cinema Studio, and prompted the score and cut it to picture. Four minutes, no dialogue.",
    "categories": [
-    "nobrief"
+    "nobrief",
+    "ai"
    ],
    "details": [
     {
@@ -756,7 +762,8 @@
    "summary": "Keeping up with the thousands of new songs uploaded to the internet daily was impossible for music producer, Alex da Kid. So IBM helped him reinvent the process.",
    "categories": [
     "campaign",
-    "influencer"
+    "influencer",
+    "ai"
    ],
    "details": [
     {
@@ -1131,7 +1138,8 @@
    "summary": "There are travel influencers, and then there’s the first time-traveling one, born from the unapologetic power of A.I.",
    "categories": [
     "campaign",
-    "influencer"
+    "influencer",
+    "ai"
    ],
    "details": [
     {
@@ -1729,7 +1737,8 @@
    "summary": "Music + Code Project",
    "categories": [
     "nobrief",
-    "music"
+    "music",
+    "ai"
    ],
    "details": [
     {
@@ -1821,7 +1830,8 @@
    "title": "Stereo Melon Studios",
    "summary": "The birth of my daughter inspired a wealth of new stories to tell.",
    "categories": [
-    "nobrief"
+    "nobrief",
+    "ai"
    ],
    "details": [
     {

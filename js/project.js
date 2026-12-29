@@ -9,7 +9,8 @@
     localStorage.setItem("theme", t);
   });
 
-  const slug = new URLSearchParams(location.search).get("p");
+  const params = new URLSearchParams(location.search);
+  const slug = params.get("p");
   let DATA, P, i = 0;
 
   // cache-buster: always load the latest content after edits
@@ -28,14 +29,38 @@
     return c ? c.label : key;
   }
 
+  /* The index view (filter + search) rides along in the address so the way
+     back lands on the same view. Only a known category key and plain search
+     text are carried; nothing here is ever used as a destination. */
+  function view() {
+    const sp = new URLSearchParams();
+    const f = params.get("filter");
+    if (f && f !== "all" && DATA.categories.some((c) => c.key === f)) sp.set("filter", f);
+    const q = (params.get("q") || "").trim().slice(0, 80);
+    if (q) sp.set("q", q);
+    return sp;
+  }
+  function indexHref() {
+    const s = view().toString();
+    return "index.html" + (s ? "?" + s : "");
+  }
+  function caseHref(slug) {
+    const sp = new URLSearchParams({ p: slug });
+    view().forEach((v, k) => sp.set(k, v));
+    return "project.html?" + sp;
+  }
+
   function build() {
+    const navIndex = document.querySelector('nav.main a[href="index.html"]');
+    if (navIndex) navIndex.href = indexHref();
+
     const n = DATA.projects.indexOf(P);
     const prev = DATA.projects[(n - 1 + DATA.projects.length) % DATA.projects.length];
     const next = DATA.projects[(n + 1) % DATA.projects.length];
 
     app.innerHTML = `
       <div class="crumbs">
-        <a href="index.html">← Back to index</a>
+        <a href="${esc(indexHref())}">← Back to index</a>
         <span>NO_${String(n + 1).padStart(2, "0")} / ${DATA.projects.length}</span>
       </div>
 
@@ -75,8 +100,8 @@
       </section>` : ""}
 
       <div class="proj-footer">
-        <a href="project.html?p=${prev.slug}">← ${esc(prev.title)}</a>
-        <a href="project.html?p=${next.slug}" style="text-align:right">${esc(next.title)} →</a>
+        <a href="${esc(caseHref(prev.slug))}">← ${esc(prev.title)}</a>
+        <a href="${esc(caseHref(next.slug))}" style="text-align:right">${esc(next.title)} →</a>
       </div>`;
 
     if (!P.items.length) return;

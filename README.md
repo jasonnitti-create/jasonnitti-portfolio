@@ -43,7 +43,7 @@ Everything editable is in `data/projects.json`. Each project looks like:
 ```
 
 - **Reorder projects** — reorder them in the `projects` array.
-- **Change a category** — valid keys: `campaign`, `brand`, `music`, `nobrief`.
+- **Change a category** — valid keys: `campaign`, `brand`, `music`, `influencer`, `nobrief`, `ai`.
   A project can have several.
 - **Edit a caption** — change the item's `caption` text.
 - **Hide a project** — delete its block (or move it to the bottom).

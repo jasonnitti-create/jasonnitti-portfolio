@@ -20,7 +20,8 @@ Collect, in a conversational way (a couple of questions at a time, not a wall of
    - Client, Type (e.g. "Social, Influencer Campaign"), Output, Industry, Agency, Awards.
 4. **Categories** — one or more of (multiSelect):
    - `campaign` (Marketing / Campaign), `brand` (Design / Brand), `music` (Music),
-     `influencer` (Influencer), `nobrief` (No Brief).
+     `influencer` (Influencer), `nobrief` (No Brief), `ai` (AI; curated, only when
+     the work itself shows AI direction).
 5. **Placement** — top of the index, bottom, or after a specific project.
 
 Derive the `slug` from the title (lowercase, hyphens, no punctuation). Confirm it with Jason.
